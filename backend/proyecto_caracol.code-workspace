@@ -1,0 +1,45 @@
+{
+	"folders": [
+		{
+			"name": "proyecto_caracol",
+			"path": ".."
+		},
+		{
+			"name": "Playground",
+			"path": "../.."
+		},
+		{
+			"name": "PyContest",
+			"path": "../../../../Desktop/PyContest"
+		},
+		{
+			"name": "veo",
+			"path": "../../../../Pictures/proyecto_hash_remover/veo"
+		},
+		{
+			"name": "auto_shorts_v2",
+			"path": "../../../../Desktop/Malena/auto_shorts_v2"
+		},
+		{
+			"name": "gemini watermark",
+			"path": "../../../../Desktop/gemini watermark"
+		},
+		{
+			"name": "Catastro GYE",
+			"path": "../../../../Desktop/Catastro GYE"
+		},
+		{
+			"name": "AvatarPaper",
+			"path": "../../../../Desktop/AvatarPaper"
+		},
+		{
+			"name": "v2",
+			"path": "../../../../Desktop/AvatarPaper/v2"
+		},
+		{
+			"name": "valentin",
+			"path": "../../../valentin"
+		}
+	],
+	"settings": {}
+}
